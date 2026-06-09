@@ -1,7 +1,17 @@
 ## >_CHANGELOG_NODE
 
-### $LOG: v.0.2.0 [2026-??-??]
-- TBC
+### $LOG: v.0.2.0 [2026-06-08]
+- **New**: Source tag added to the bottom of all rules pages to explain rules source.
+- **Remo**ved: toc "Mainframe" index from all section index.md pages.
+- **New**: Subnet sub-index added to all section index.md pages.
+- **Updated**: config.yml (site description).
+- **Fix**: Deckbuilding > Influence (missing nav arrows).
+- **Fix**: Reference > Symbols (Mobile only: Move Runner section below Corp).
+- **New**: About (section).
+- **Updated**: About > Disclaimer.
+- **New**: Futureproofing (section).
+- **Excluded**: Index, About and Futureproofing pages from Search.
+- **Project Update**: This project now part of Dial‑Up Mod Lab, my new fanmade space for all of my game tools and experiments. Still the same project, still fanmade, still me (@56kBeard), just organised under one roof.
 
 ### $LOG: v.0.1.0 [2025-05-04]
 - Glossary (Part 2)
